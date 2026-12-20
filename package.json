@@ -1,0 +1,25 @@
+{
+  "name": "save-the-duck-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "「救了只鸭」APK Web 复刻版（Cocos Creator 2.4.11 Web Runtime + Rsbuild + TypeScript SDK 适配层）",
+  "scripts": {
+    "dev": "rsbuild dev",
+    "build": "rsbuild build",
+    "preview": "rsbuild preview",
+    "typecheck": "tsc --noEmit",
+    "extract": "python3 scripts/extract-apk.py"
+  },
+  "browserslist": [
+    "Android >= 7",
+    "iOS >= 12",
+    "Chrome >= 70",
+    "Safari >= 12",
+    "not dead"
+  ],
+  "devDependencies": {
+    "@rsbuild/core": "^1.3.18",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,1418 @@
+
+duck.png
+size: 2048,2036
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jieya_001/上嘴
+  rotate: false
+  xy: 1365, 1982
+  size: 113, 51
+  orig: 113, 51
+  offset: 0, 0
+  index: -1
+jieya_001/下嘴
+  rotate: false
+  xy: 1283, 1985
+  size: 80, 48
+  orig: 80, 48
+  offset: 0, 0
+  index: -1
+jieya_001/中毛
+  rotate: true
+  xy: 1480, 1978
+  size: 55, 67
+  orig: 55, 67
+  offset: 0, 0
+  index: -1
+jieya_001/眼框
+  rotate: false
+  xy: 1187, 1987
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+jieya_065/眼框
+  rotate: false
+  xy: 1187, 1987
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+jieya_001/眼瞳
+  rotate: false
+  xy: 2, 2022
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+jieya_001/翅膀
+  rotate: false
+  xy: 1026, 1823
+  size: 112, 88
+  orig: 112, 88
+  offset: 0, 0
+  index: -1
+jieya_001/翅膀2
+  rotate: false
+  xy: 1073, 1703
+  size: 111, 103
+  orig: 111, 103
+  offset: 0, 0
+  index: -1
+jieya_001/脚
+  rotate: true
+  xy: 1549, 1966
+  size: 67, 93
+  orig: 67, 93
+  offset: 0, 0
+  index: -1
+jieya_001/腮红
+  rotate: false
+  xy: 15, 2015
+  size: 22, 18
+  orig: 22, 18
+  offset: 0, 0
+  index: -1
+jieya_001/身子
+  rotate: true
+  xy: 1546, 648
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_001/鸭头
+  rotate: true
+  xy: 1186, 1698
+  size: 103, 105
+  orig: 103, 105
+  offset: 0, 0
+  index: -1
+jieya_045/鸭头
+  rotate: true
+  xy: 1186, 1698
+  size: 103, 105
+  orig: 103, 105
+  offset: 0, 0
+  index: -1
+jieya_002/翅膀
+  rotate: false
+  xy: 1700, 1771
+  size: 113, 89
+  orig: 113, 91
+  offset: 0, 0
+  index: -1
+jieya_002/身子
+  rotate: false
+  xy: 1802, 198
+  size: 240, 448
+  orig: 240, 460
+  offset: 0, 3
+  index: -1
+jieya_002/鸭头
+  rotate: false
+  xy: 307, 1339
+  size: 157, 139
+  orig: 157, 139
+  offset: 0, 0
+  index: -1
+jieya_003/眼框
+  rotate: false
+  xy: 39, 2014
+  size: 37, 19
+  orig: 37, 19
+  offset: 0, 0
+  index: -1
+jieya_003/翅膀
+  rotate: false
+  xy: 1856, 1946
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_003/脚
+  rotate: true
+  xy: 1644, 1966
+  size: 67, 93
+  orig: 67, 93
+  offset: 0, 0
+  index: -1
+jieya_003/身子
+  rotate: true
+  xy: 2, 558
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_003/鸭头
+  rotate: false
+  xy: 1416, 1081
+  size: 168, 159
+  orig: 168, 159
+  offset: 0, 0
+  index: -1
+jieya_004/鸭头
+  rotate: false
+  xy: 475, 1180
+  size: 167, 151
+  orig: 167, 151
+  offset: 0, 0
+  index: -1
+jieya_005/翅膀
+  rotate: false
+  xy: 235, 1731
+  size: 113, 91
+  orig: 113, 91
+  offset: 0, 0
+  index: -1
+jieya_005/鸭头
+  rotate: false
+  xy: 2, 820
+  size: 223, 194
+  orig: 223, 194
+  offset: 0, 0
+  index: -1
+jieya_006/翅膀
+  rotate: false
+  xy: 1847, 1657
+  size: 113, 107
+  orig: 113, 107
+  offset: 0, 0
+  index: -1
+jieya_006/鸭头
+  rotate: false
+  xy: 340, 1009
+  size: 178, 169
+  orig: 178, 169
+  offset: 0, 0
+  index: -1
+jieya_007/翅膀
+  rotate: false
+  xy: 572, 1723
+  size: 113, 99
+  orig: 113, 99
+  offset: 0, 0
+  index: -1
+jieya_007/身子
+  rotate: true
+  xy: 452, 484
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_007/鸭头
+  rotate: false
+  xy: 2, 1349
+  size: 153, 138
+  orig: 153, 138
+  offset: 0, 0
+  index: -1
+jieya_008/翅膀
+  rotate: false
+  xy: 1140, 1808
+  size: 114, 88
+  orig: 114, 88
+  offset: 0, 0
+  index: -1
+jieya_008/身子
+  rotate: true
+  xy: 902, 440
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_008/鸭头
+  rotate: false
+  xy: 661, 1329
+  size: 160, 140
+  orig: 160, 141
+  offset: 0, 1
+  index: -1
+jieya_009/翅膀
+  rotate: false
+  xy: 2, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_009/鸭头
+  rotate: true
+  xy: 1338, 1424
+  size: 136, 155
+  orig: 136, 155
+  offset: 0, 0
+  index: -1
+jieya_010/翅膀
+  rotate: false
+  xy: 350, 1729
+  size: 116, 93
+  orig: 116, 93
+  offset: 0, 0
+  index: -1
+jieya_010/鸭头
+  rotate: false
+  xy: 899, 956
+  size: 225, 180
+  orig: 225, 180
+  offset: 0, 0
+  index: -1
+jieya_011/翅膀
+  rotate: false
+  xy: 1256, 1803
+  size: 113, 88
+  orig: 113, 88
+  offset: 0, 0
+  index: -1
+jieya_011/鸭头
+  rotate: false
+  xy: 317, 1181
+  size: 156, 150
+  orig: 156, 150
+  offset: 0, 0
+  index: -1
+jieya_012/鸭头
+  rotate: true
+  xy: 1126, 935
+  size: 182, 192
+  orig: 182, 192
+  offset: 0, 0
+  index: -1
+jieya_013/眼框
+  rotate: false
+  xy: 1235, 1987
+  size: 46, 46
+  orig: 46, 46
+  offset: 0, 0
+  index: -1
+jieya_013/翅膀
+  rotate: false
+  xy: 1815, 1766
+  size: 115, 89
+  orig: 115, 89
+  offset: 0, 0
+  index: -1
+jieya_013/鸭头
+  rotate: true
+  xy: 162, 1483
+  size: 132, 169
+  orig: 132, 169
+  offset: 0, 0
+  index: -1
+jieya_014/翅膀
+  rotate: false
+  xy: 116, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_014/身子
+  rotate: true
+  xy: 1352, 407
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_014/鸭头
+  rotate: false
+  xy: 969, 1586
+  size: 117, 115
+  orig: 117, 115
+  offset: 0, 0
+  index: -1
+jieya_015/鸭头
+  rotate: false
+  xy: 466, 1333
+  size: 193, 139
+  orig: 193, 139
+  offset: 0, 0
+  index: -1
+jieya_016/翅膀
+  rotate: false
+  xy: 230, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_019/翅膀
+  rotate: false
+  xy: 230, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_022/翅膀
+  rotate: false
+  xy: 230, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_023/翅膀
+  rotate: false
+  xy: 230, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_026/翅膀
+  rotate: false
+  xy: 230, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_016/鸭头
+  rotate: false
+  xy: 2, 1025
+  size: 170, 162
+  orig: 170, 162
+  offset: 0, 0
+  index: -1
+jieya_017/翅膀
+  rotate: false
+  xy: 344, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_017/身子
+  rotate: true
+  xy: 2, 317
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_017/鸭头
+  rotate: true
+  xy: 1293, 1694
+  size: 103, 105
+  orig: 103, 105
+  offset: 0, 0
+  index: -1
+jieya_018/翅膀
+  rotate: false
+  xy: 458, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_018/身子
+  rotate: true
+  xy: 452, 243
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_018/鸭头
+  rotate: true
+  xy: 253, 1617
+  size: 110, 141
+  orig: 110, 141
+  offset: 0, 0
+  index: -1
+jieya_019/鸭头
+  rotate: true
+  xy: 469, 1474
+  size: 132, 228
+  orig: 132, 228
+  offset: 0, 0
+  index: -1
+jieya_020/翅膀
+  rotate: false
+  xy: 572, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_020/身子
+  rotate: true
+  xy: 902, 199
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_020/鸭头
+  rotate: true
+  xy: 157, 1343
+  size: 138, 148
+  orig: 138, 148
+  offset: 0, 0
+  index: -1
+jieya_021/翅膀
+  rotate: false
+  xy: 686, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_021/身子
+  rotate: true
+  xy: 1352, 166
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_021/鸭头
+  rotate: true
+  xy: 1511, 1542
+  size: 122, 132
+  orig: 122, 132
+  offset: 0, 0
+  index: -1
+jieya_022/身子
+  rotate: true
+  xy: 2, 76
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_022/鸭头
+  rotate: false
+  xy: 1657, 1239
+  size: 150, 147
+  orig: 150, 147
+  offset: 0, 0
+  index: -1
+jieya_023/鸭头
+  rotate: true
+  xy: 1359, 1562
+  size: 118, 150
+  orig: 118, 150
+  offset: 0, 0
+  index: -1
+jieya_024/翅膀
+  rotate: false
+  xy: 800, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_024/身子
+  rotate: true
+  xy: 452, 2
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_024/鸭头
+  rotate: true
+  xy: 512, 1608
+  size: 113, 145
+  orig: 113, 145
+  offset: 0, 0
+  index: -1
+jieya_025/翅膀
+  rotate: false
+  xy: 914, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_025/鸭头
+  rotate: false
+  xy: 1794, 1388
+  size: 143, 137
+  orig: 143, 137
+  offset: 0, 0
+  index: -1
+jieya_026/鸭头
+  rotate: false
+  xy: 714, 971
+  size: 183, 173
+  orig: 183, 173
+  offset: 0, 0
+  index: -1
+jieya_027/翅膀
+  rotate: false
+  xy: 1028, 1913
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_027/鸭头
+  rotate: true
+  xy: 659, 1608
+  size: 113, 175
+  orig: 113, 175
+  offset: 0, 0
+  index: -1
+jieya_028/翅膀
+  rotate: false
+  xy: 1142, 1898
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_028/鸭头
+  rotate: false
+  xy: 174, 1016
+  size: 164, 163
+  orig: 164, 163
+  offset: 0, 0
+  index: -1
+jieya_029/鸭头
+  rotate: true
+  xy: 1400, 1682
+  size: 103, 120
+  orig: 103, 120
+  offset: 0, 0
+  index: -1
+jieya_030/翅膀
+  rotate: false
+  xy: 1363, 1893
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_030/鸭头
+  rotate: false
+  xy: 838, 1449
+  size: 198, 135
+  orig: 198, 135
+  offset: 0, 0
+  index: -1
+jieya_031/翅膀
+  rotate: false
+  xy: 1477, 1877
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_031/鸭头
+  rotate: true
+  xy: 1214, 1119
+  size: 156, 200
+  orig: 156, 200
+  offset: 0, 0
+  index: -1
+jieya_032/翅膀
+  rotate: false
+  xy: 1591, 1877
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_032/鸭头
+  rotate: true
+  xy: 836, 1607
+  size: 114, 131
+  orig: 114, 131
+  offset: 0, 0
+  index: -1
+jieya_033/鸭头
+  rotate: true
+  xy: 699, 1471
+  size: 134, 137
+  orig: 134, 137
+  offset: 0, 0
+  index: -1
+jieya_034/翅膀
+  rotate: false
+  xy: 1595, 1780
+  size: 103, 95
+  orig: 103, 95
+  offset: 0, 0
+  index: -1
+jieya_034/身子
+  rotate: true
+  xy: 676, 725
+  size: 229, 403
+  orig: 229, 409
+  offset: 0, 1
+  index: -1
+jieya_034/鸭头
+  rotate: false
+  xy: 1586, 1076
+  size: 183, 161
+  orig: 183, 161
+  offset: 0, 0
+  index: -1
+jieya_035/翅膀
+  rotate: false
+  xy: 1705, 1862
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_035/鸭头
+  rotate: false
+  xy: 1645, 1534
+  size: 127, 124
+  orig: 127, 124
+  offset: 0, 0
+  index: -1
+jieya_036/翅膀
+  rotate: false
+  xy: 1819, 1857
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_036/鸭头
+  rotate: true
+  xy: 1522, 1675
+  size: 103, 105
+  orig: 103, 105
+  offset: 0, 0
+  index: -1
+jieya_037/翅膀
+  rotate: false
+  xy: 971, 1721
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+jieya_037/鸭头
+  rotate: true
+  xy: 1144, 1291
+  size: 145, 158
+  orig: 145, 158
+  offset: 0, 0
+  index: -1
+jieya_038/翅膀
+  rotate: false
+  xy: 1739, 1660
+  size: 106, 104
+  orig: 106, 104
+  offset: 0, 0
+  index: -1
+jieya_038/鸭头
+  rotate: true
+  xy: 1038, 1443
+  size: 135, 160
+  orig: 135, 160
+  offset: 0, 0
+  index: -1
+jieya_039/翅膀
+  rotate: false
+  xy: 1256, 1896
+  size: 105, 87
+  orig: 105, 87
+  offset: 0, 0
+  index: -1
+jieya_039/鸭头
+  rotate: false
+  xy: 2, 1193
+  size: 157, 148
+  orig: 157, 148
+  offset: 0, 0
+  index: -1
+jieya_040/翅膀
+  rotate: false
+  xy: 1932, 1766
+  size: 112, 89
+  orig: 112, 91
+  offset: 0, 2
+  index: -1
+jieya_040/鸭头
+  rotate: false
+  xy: 823, 1305
+  size: 164, 142
+  orig: 164, 142
+  offset: 0, 0
+  index: -1
+jieya_041/翅膀
+  rotate: false
+  xy: 1088, 1580
+  size: 126, 116
+  orig: 126, 116
+  offset: 0, 0
+  index: -1
+jieya_041/鸭头
+  rotate: true
+  xy: 161, 1189
+  size: 148, 154
+  orig: 148, 154
+  offset: 0, 0
+  index: -1
+jieya_042/鸭头
+  rotate: true
+  xy: 798, 1723
+  size: 99, 171
+  orig: 99, 171
+  offset: 0, 0
+  index: -1
+jieya_043/翅膀
+  rotate: false
+  xy: 2, 1623
+  size: 120, 107
+  orig: 120, 107
+  offset: 0, 0
+  index: -1
+jieya_043/鸭头
+  rotate: true
+  xy: 989, 1298
+  size: 143, 153
+  orig: 143, 153
+  offset: 0, 0
+  index: -1
+jieya_044/翅膀
+  rotate: false
+  xy: 2, 1824
+  size: 119, 87
+  orig: 119, 87
+  offset: 0, 0
+  index: -1
+jieya_044/鸭头
+  rotate: true
+  xy: 1320, 896
+  size: 183, 194
+  orig: 183, 194
+  offset: 0, 0
+  index: -1
+jieya_045/翅膀
+  rotate: false
+  xy: 122, 1732
+  size: 111, 90
+  orig: 111, 90
+  offset: 0, 0
+  index: -1
+jieya_046/翅膀
+  rotate: false
+  xy: 1477, 1787
+  size: 116, 88
+  orig: 116, 88
+  offset: 0, 0
+  index: -1
+jieya_046/鸭头
+  rotate: false
+  xy: 124, 1620
+  size: 127, 109
+  orig: 127, 109
+  offset: 0, 0
+  index: -1
+jieya_047/翅膀
+  rotate: false
+  xy: 1933, 1857
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_047/鸭头
+  rotate: false
+  xy: 806, 1146
+  size: 194, 150
+  orig: 194, 150
+  offset: 0, 0
+  index: -1
+jieya_048/翅膀
+  rotate: false
+  xy: 123, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_048/鸭头
+  rotate: true
+  xy: 227, 799
+  size: 208, 230
+  orig: 208, 230
+  offset: 0, 0
+  index: -1
+jieya_049/鸭头
+  rotate: true
+  xy: 459, 788
+  size: 208, 215
+  orig: 208, 215
+  offset: 0, 0
+  index: -1
+jieya_050/翅膀
+  rotate: false
+  xy: 237, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_050/鸭头
+  rotate: true
+  xy: 1216, 1575
+  size: 117, 141
+  orig: 117, 141
+  offset: 0, 0
+  index: -1
+jieya_051/翅膀
+  rotate: false
+  xy: 687, 1723
+  size: 109, 99
+  orig: 109, 99
+  offset: 0, 0
+  index: -1
+jieya_051/鸭头
+  rotate: false
+  xy: 520, 998
+  size: 192, 172
+  orig: 192, 172
+  offset: 0, 0
+  index: -1
+jieya_052/翅膀
+  rotate: false
+  xy: 468, 1726
+  size: 102, 96
+  orig: 102, 96
+  offset: 0, 0
+  index: -1
+jieya_052/鸭头
+  rotate: false
+  xy: 1002, 1138
+  size: 210, 151
+  orig: 210, 151
+  offset: 0, 0
+  index: -1
+jieya_053/翅膀
+  rotate: true
+  xy: 1739, 1951
+  size: 82, 115
+  orig: 82, 115
+  offset: 0, 0
+  index: -1
+jieya_053/鸭头
+  rotate: false
+  xy: 644, 1172
+  size: 160, 155
+  orig: 160, 155
+  offset: 0, 0
+  index: -1
+jieya_054/翅膀
+  rotate: true
+  xy: 1371, 1799
+  size: 92, 104
+  orig: 92, 104
+  offset: 0, 0
+  index: -1
+jieya_054/鸭头
+  rotate: true
+  xy: 1805, 889
+  size: 185, 192
+  orig: 185, 192
+  offset: 0, 0
+  index: -1
+jieya_055/翅膀
+  rotate: false
+  xy: 396, 1614
+  size: 114, 110
+  orig: 114, 110
+  offset: 0, 0
+  index: -1
+jieya_055/鸭头
+  rotate: false
+  xy: 1771, 1076
+  size: 212, 161
+  orig: 212, 161
+  offset: 0, 0
+  index: -1
+jieya_056/翅膀
+  rotate: false
+  xy: 351, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_056/鸭头
+  rotate: false
+  xy: 1809, 1239
+  size: 154, 147
+  orig: 154, 147
+  offset: 0, 0
+  index: -1
+jieya_057/翅膀
+  rotate: false
+  xy: 465, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_057/鸭头
+  rotate: true
+  xy: 1629, 1666
+  size: 103, 108
+  orig: 103, 108
+  offset: 0, 0
+  index: -1
+jieya_058/翅膀
+  rotate: false
+  xy: 2, 1733
+  size: 118, 89
+  orig: 118, 89
+  offset: 0, 0
+  index: -1
+jieya_058/鸭头
+  rotate: true
+  xy: 1304, 1277
+  size: 145, 188
+  orig: 145, 188
+  offset: 0, 0
+  index: -1
+jieya_059/鸭头
+  rotate: true
+  xy: 1495, 1404
+  size: 136, 142
+  orig: 136, 142
+  offset: 0, 0
+  index: -1
+jieya_060/鸭头
+  rotate: false
+  xy: 333, 1480
+  size: 134, 132
+  orig: 134, 132
+  offset: 0, 0
+  index: -1
+jieya_061/翅膀
+  rotate: false
+  xy: 579, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_061/鸭头
+  rotate: false
+  xy: 2, 1489
+  size: 158, 129
+  orig: 158, 129
+  offset: 0, 0
+  index: -1
+jieya_062/鸭头
+  rotate: true
+  xy: 1200, 1438
+  size: 135, 136
+  orig: 135, 136
+  offset: 0, 0
+  index: -1
+jieya_063/翅膀
+  rotate: false
+  xy: 693, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_063/鸭头
+  rotate: true
+  xy: 1494, 1242
+  size: 145, 161
+  orig: 145, 161
+  offset: 0, 0
+  index: -1
+jieya_064/翅膀
+  rotate: false
+  xy: 807, 1824
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+jieya_064/鸭头
+  rotate: true
+  xy: 1639, 1389
+  size: 136, 153
+  orig: 136, 153
+  offset: 0, 0
+  index: -1
+jieya_065/翅膀
+  rotate: false
+  xy: 921, 1824
+  size: 103, 87
+  orig: 103, 87
+  offset: 0, 0
+  index: -1
+jieya_065/鸭头
+  rotate: true
+  xy: 1774, 1527
+  size: 128, 143
+  orig: 128, 143
+  offset: 0, 0
+  index: -1
+弹窗
+  rotate: false
+  xy: 1081, 681
+  size: 463, 209
+  orig: 463, 209
+  offset: 0, 0
+  index: -1
+竖绳
+  rotate: true
+  xy: 78, 2002
+  size: 31, 1107
+  orig: 31, 1107
+  offset: 0, 0
+  index: -1
+绳子
+  rotate: false
+  xy: 1516, 892
+  size: 287, 182
+  orig: 287, 182
+  offset: 0, 0
+  index: -1
+
+duck2.png
+size: 1992,1940
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jieya_005/身子
+  rotate: true
+  xy: 1496, 1189
+  size: 245, 448
+  orig: 245, 454
+  offset: 0, 0
+  index: -1
+jieya_006/身子
+  rotate: false
+  xy: 275, 579
+  size: 261, 448
+  orig: 261, 454
+  offset: 0, 0
+  index: -1
+jieya_009/身子
+  rotate: false
+  xy: 2, 106
+  size: 260, 454
+  orig: 260, 454
+  offset: 0, 0
+  index: -1
+jieya_011/身子
+  rotate: true
+  xy: 766, 1240
+  size: 248, 450
+  orig: 248, 457
+  offset: 0, 0
+  index: -1
+jieya_012/身子
+  rotate: true
+  xy: 1535, 452
+  size: 244, 448
+  orig: 244, 454
+  offset: 0, 0
+  index: -1
+jieya_013/身子
+  rotate: true
+  xy: 1218, 1436
+  size: 246, 448
+  orig: 246, 454
+  offset: 0, 0
+  index: -1
+jieya_015/身子
+  rotate: true
+  xy: 283, 1239
+  size: 242, 481
+  orig: 242, 481
+  offset: 0, 0
+  index: -1
+jieya_016/身子
+  rotate: false
+  xy: 1038, 340
+  size: 248, 448
+  orig: 248, 454
+  offset: 0, 0
+  index: -1
+jieya_023/身子
+  rotate: false
+  xy: 538, 786
+  size: 254, 451
+  orig: 254, 458
+  offset: 0, 0
+  index: -1
+jieya_026/身子
+  rotate: true
+  xy: 1254, 1692
+  size: 246, 448
+  orig: 246, 454
+  offset: 0, 0
+  index: -1
+jieya_028/身子
+  rotate: false
+  xy: 544, 1490
+  size: 257, 448
+  orig: 257, 458
+  offset: 0, 2
+  index: -1
+jieya_029/身子
+  rotate: false
+  xy: 794, 790
+  size: 249, 448
+  orig: 249, 458
+  offset: 0, 2
+  index: -1
+jieya_031/身子
+  rotate: true
+  xy: 1045, 992
+  size: 246, 449
+  orig: 246, 454
+  offset: 0, 0
+  index: -1
+jieya_033/身子
+  rotate: false
+  xy: 284, 1488
+  size: 258, 450
+  orig: 258, 454
+  offset: 0, 0
+  index: -1
+jieya_036/身子
+  rotate: true
+  xy: 1234, 91
+  size: 247, 448
+  orig: 247, 454
+  offset: 0, 0
+  index: -1
+jieya_041/身子
+  rotate: false
+  xy: 2, 1483
+  size: 280, 455
+  orig: 280, 465
+  offset: 0, 0
+  index: -1
+jieya_042/身子
+  rotate: true
+  xy: 1535, 698
+  size: 242, 453
+  orig: 242, 463
+  offset: 0, 0
+  index: -1
+jieya_043/身子
+  rotate: false
+  xy: 2, 562
+  size: 271, 465
+  orig: 271, 487
+  offset: 0, 0
+  index: -1
+jieya_046/身子
+  rotate: false
+  xy: 527, 127
+  size: 255, 450
+  orig: 255, 457
+  offset: 0, 0
+  index: -1
+jieya_047/身子
+  rotate: false
+  xy: 784, 336
+  size: 252, 448
+  orig: 252, 454
+  offset: 0, 0
+  index: -1
+jieya_048/身子
+  rotate: false
+  xy: 1704, 1490
+  size: 245, 448
+  orig: 245, 454
+  offset: 0, 0
+  index: -1
+jieya_054/身子
+  rotate: false
+  xy: 1684, 2
+  size: 244, 448
+  orig: 244, 454
+  offset: 0, 0
+  index: -1
+jieya_056/身子
+  rotate: false
+  xy: 1288, 541
+  size: 245, 449
+  orig: 245, 454
+  offset: 0, 0
+  index: -1
+jieya_058/身子
+  rotate: false
+  xy: 264, 111
+  size: 261, 449
+  orig: 261, 454
+  offset: 0, 0
+  index: -1
+jieya_059/身子
+  rotate: true
+  xy: 1535, 942
+  size: 245, 448
+  orig: 245, 454
+  offset: 0, 0
+  index: -1
+jieya_060/身子
+  rotate: true
+  xy: 803, 1684
+  size: 254, 449
+  orig: 254, 454
+  offset: 0, 0
+  index: -1
+jieya_062/身子
+  rotate: false
+  xy: 2, 1029
+  size: 279, 452
+  orig: 279, 454
+  offset: 0, 0
+  index: -1
+jieya_064/身子
+  rotate: true
+  xy: 784, 82
+  size: 252, 448
+  orig: 252, 454
+  offset: 0, 0
+  index: -1
+
+duck3.png
+size: 1804,1456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jieya_004/身子
+  rotate: true
+  xy: 452, 491
+  size: 240, 448
+  orig: 240, 454
+  offset: 0, 0
+  index: -1
+jieya_010/身子
+  rotate: true
+  xy: 903, 3
+  size: 243, 448
+  orig: 243, 454
+  offset: 0, 0
+  index: -1
+jieya_019/身子
+  rotate: true
+  xy: 2, 1215
+  size: 239, 449
+  orig: 239, 461
+  offset: 0, 3
+  index: -1
+jieya_025/身子
+  rotate: true
+  xy: 453, 1215
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_027/身子
+  rotate: true
+  xy: 903, 1215
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_030/身子
+  rotate: true
+  xy: 1353, 1215
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_032/身子
+  rotate: true
+  xy: 2, 974
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_035/身子
+  rotate: true
+  xy: 452, 974
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_037/身子
+  rotate: true
+  xy: 902, 491
+  size: 240, 448
+  orig: 240, 454
+  offset: 0, 0
+  index: -1
+jieya_038/身子
+  rotate: true
+  xy: 2, 249
+  size: 241, 448
+  orig: 242, 454
+  offset: 1, 0
+  index: -1
+jieya_039/身子
+  rotate: true
+  xy: 1352, 491
+  size: 240, 448
+  orig: 240, 454
+  offset: 0, 0
+  index: -1
+jieya_040/身子
+  rotate: true
+  xy: 902, 974
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_044/身子
+  rotate: true
+  xy: 1352, 974
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_045/身子
+  rotate: true
+  xy: 2, 733
+  size: 239, 448
+  orig: 239, 453
+  offset: 0, 0
+  index: -1
+jieya_049/身子
+  rotate: true
+  xy: 452, 733
+  size: 239, 448
+  orig: 239, 453
+  offset: 0, 0
+  index: -1
+jieya_050/身子
+  rotate: true
+  xy: 1353, 247
+  size: 242, 448
+  orig: 242, 454
+  offset: 0, 0
+  index: -1
+jieya_051/身子
+  rotate: true
+  xy: 452, 4
+  size: 242, 449
+  orig: 245, 455
+  offset: 0, 0
+  index: -1
+jieya_052/身子
+  rotate: true
+  xy: 452, 248
+  size: 241, 448
+  orig: 242, 454
+  offset: 1, 0
+  index: -1
+jieya_053/身子
+  rotate: true
+  xy: 902, 733
+  size: 239, 448
+  orig: 239, 453
+  offset: 0, 0
+  index: -1
+jieya_055/身子
+  rotate: true
+  xy: 1353, 2
+  size: 243, 449
+  orig: 246, 459
+  offset: 0, 2
+  index: -1
+jieya_057/身子
+  rotate: true
+  xy: 1352, 733
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
+jieya_061/身子
+  rotate: true
+  xy: 902, 248
+  size: 241, 449
+  orig: 242, 454
+  offset: 1, 0
+  index: -1
+jieya_063/身子
+  rotate: true
+  xy: 2, 5
+  size: 242, 448
+  orig: 244, 454
+  offset: 2, 0
+  index: -1
+jieya_065/身子
+  rotate: true
+  xy: 2, 492
+  size: 239, 448
+  orig: 239, 454
+  offset: 0, 0
+  index: -1
