@@ -1,4 +1,5 @@
 import './style.css';
+import { PwaManager } from './pwa/PwaManager';
 import { initDuckGameSDK } from './sdk';
 import { mountDevToolbar } from './ui/DevToolbar';
 
@@ -40,9 +41,12 @@ async function bootstrap(): Promise<void> {
   const splashText = document.getElementById('web-splash-text');
   const splashBar = document.getElementById('web-splash-bar');
 
+  const pwa = new PwaManager();
+  pwa.init();
+
   const sdk = initDuckGameSDK();
   await sdk.ready();
-  mountDevToolbar(sdk);
+  mountDevToolbar(sdk, pwa);
   installWebAudioAutoUnlock();
 
   try {

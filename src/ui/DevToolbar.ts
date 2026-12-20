@@ -1,6 +1,7 @@
+import type { PwaManager } from '../pwa/PwaManager';
 import type { DuckGameSDKHub, MockAdBehavior, SDKLogEntry } from '../sdk';
 
-export function mountDevToolbar(sdk: DuckGameSDKHub): void {
+export function mountDevToolbar(sdk: DuckGameSDKHub, pwa?: PwaManager): void {
   const cfg = sdk.getConfig();
   if (!cfg.showDevToolbar) return;
 
@@ -43,6 +44,7 @@ export function mountDevToolbar(sdk: DuckGameSDKHub): void {
       <button type="button" class="sdk-dev-mini-btn" id="sdk-switch-account">切换游客账号</button>
       <button type="button" class="sdk-dev-mini-btn" id="sdk-reset-save">清空本地存档</button>
     </div>
+    <div id="sdk-pwa-box" style="margin-bottom:8px;"></div>
     <div style="color:#94a3b8;font-weight:600;">SDK / 接口调用日志</div>
     <div id="sdk-dev-logs" class="sdk-dev-logs"></div>
   `;
@@ -100,6 +102,23 @@ export function mountDevToolbar(sdk: DuckGameSDKHub): void {
     sdk.resetAllLocalData();
     window.location.reload();
   });
+
+  const pwaBox = panel.querySelector('#sdk-pwa-box');
+  const syncPwaBox = () => {
+    if (!pwaBox || !pwa) return;
+    if (pwa.canInstall()) {
+      pwaBox.innerHTML = `<button type="button" class="sdk-dev-mini-btn" style="width:100%;background:#facc15;color:#0f172a;font-weight:800;" id="sdk-pwa-install">📲 安装 PWA 到桌面</button>`;
+      pwaBox.querySelector('#sdk-pwa-install')?.addEventListener('click', () => {
+        void pwa.promptInstall();
+      });
+    } else if (pwa.shouldShowIosHint()) {
+      pwaBox.innerHTML = `<div style="font-size:11px;color:#fde047;background:rgba(250,204,21,0.1);padding:6px 8px;border-radius:8px;">Safari 提示：点底部分享 ⬆️ →「添加到主屏幕」</div>`;
+    } else {
+      pwaBox.innerHTML = '';
+    }
+  };
+  syncPwaBox();
+  pwa?.onChange(syncPwaBox);
 
   document.body.appendChild(fab);
   document.body.appendChild(panel);
